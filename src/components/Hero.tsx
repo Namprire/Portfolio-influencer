@@ -1,6 +1,7 @@
 import Image from "next/image";
 import { portfolio } from "@/src/content/portfolio";
 import { buildCollaborationMailto } from "@/src/lib/mailto";
+import { SocialFollowerCounts } from "@/src/components/SocialFollowerCounts";
 
 export function Hero() {
   const mailto = buildCollaborationMailto(portfolio.email);
@@ -19,16 +20,7 @@ export function Hero() {
             See selected work
           </a>
         </div>
-        <dl className="followerStats" aria-label="Social following">
-          <div>
-            <dt>TikTok followers</dt>
-            <dd>828K</dd>
-          </div>
-          <div>
-            <dt>Instagram followers</dt>
-            <dd>60K</dd>
-          </div>
-        </dl>
+        <SocialFollowerCounts />
       </div>
       <div className="heroArtwork">
         <Image
