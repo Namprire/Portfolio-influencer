@@ -107,37 +107,35 @@ const campaigns: Campaign[] = [
   },
 ];
 
-const brandNames = [
-  "Acer",
-  "JMGO",
-  "Vividstorm",
-  "Gigabyte",
-  "Govee",
-  "Narwal",
-  "Yeedi",
-  "OBSBOT",
-  "Xiaomi",
-  "Banggood",
-  "Fifine",
-  "FlexiSpot",
-  "Autonomous",
-  "Drop",
-  "Divoom",
-  "Notion",
-  "Mountain.gg",
-  "Dangbei",
-  "ROKR",
-  "SHARGE",
-  "Akko",
-  "EZVALO",
-  "SwitchBot",
-  "Quntis",
-  "Famiworths",
-  "Bosch",
-  "Audi",
-] as const;
-
-const logoSlug = (name: string) => name.toLowerCase().replaceAll(".", "-").replaceAll(" ", "-");
+const brands: Brand[] = [
+  { name: "Acer", logo: "/brands/acer.svg" },
+  { name: "JMGO", logo: "/brands/jmgo.png" },
+  { name: "Vividstorm", logo: "/brands/vividstorm.png" },
+  { name: "Gigabyte", logo: "/brands/gigabyte.png" },
+  { name: "Govee", logo: "/brands/govee.png" },
+  { name: "Narwal", logo: "/brands/narwal.png" },
+  { name: "Yeedi", logo: "/brands/yeedi.png" },
+  { name: "OBSBOT", logo: "/brands/obsbot.png" },
+  { name: "Xiaomi", logo: "/brands/xiaomi.svg" },
+  { name: "Banggood", logo: "/brands/banggood.png" },
+  { name: "Fifine", logo: "/brands/fifine.png" },
+  { name: "FlexiSpot", logo: "/brands/flexispot.png" },
+  { name: "Autonomous", logo: "/brands/autonomous.png" },
+  { name: "Drop", logo: "/brands/drop.png" },
+  { name: "Divoom", logo: "/brands/divoom.png" },
+  { name: "Notion", logo: "/brands/notion.svg" },
+  { name: "Mountain.gg", logo: "/brands/mountain-gg.png" },
+  { name: "Dangbei", logo: "/brands/dangbei.png" },
+  { name: "ROKR", logo: "/brands/rokr.png" },
+  { name: "SHARGE", logo: "/brands/sharge.png" },
+  { name: "Akko", logo: "/brands/akko.png" },
+  { name: "EZVALO", logo: "/brands/ezvalo.png" },
+  { name: "SwitchBot", logo: "/brands/switchbot.png" },
+  { name: "Quntis", logo: "/brands/quntis.png" },
+  { name: "Famiworths", logo: "/brands/famiworths.png" },
+  { name: "Bosch", logo: "/brands/bosch.svg" },
+  { name: "Audi", logo: "/brands/audi.svg" },
+];
 
 export const portfolio = {
   email: "nam2002.NN@gmail.com",
@@ -147,17 +145,12 @@ export const portfolio = {
   },
   hero: {
     eyebrow: "Technology creator · UGC · Creative concepts",
-    title: "Creator-led stories that make technology worth trying.",
+    title: "Tech creator for brands worth watching",
     description:
-      "I help technology and AI brands turn complex products into concise, human short-form content built for attention.",
+      "I turn technology, AI, and everyday products into short-form stories people actually want to watch.",
   },
   campaigns,
-  brands: brandNames.map(
-    (name): Brand => ({
-      name,
-      logo: `/brands/${logoSlug(name)}.svg`,
-    }),
-  ),
+  brands,
   audience: {
     age: { label: "Aged 18–34", value: "85.4%" },
     gender: [

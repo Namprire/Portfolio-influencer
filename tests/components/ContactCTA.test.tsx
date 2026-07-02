@@ -6,7 +6,9 @@ describe("ContactCTA", () => {
   it("keeps the collaboration email and social links visible", () => {
     render(<ContactCTA />);
 
-    expect(screen.getByRole("heading", { name: "Ready to collaborate?" })).toBeVisible();
+    expect(
+      screen.getByRole("heading", { name: "Let's make something worth watching" }),
+    ).toBeVisible();
     expect(screen.getByRole("link", { name: "Request Rate Card" })).toHaveAttribute(
       "href",
       expect.stringMatching(/^mailto:nam2002\.NN@gmail\.com/),

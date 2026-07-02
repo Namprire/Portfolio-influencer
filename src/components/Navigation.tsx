@@ -12,7 +12,7 @@ export function Navigation() {
       <header className="siteHeader">
         <nav className="navigation container" aria-label="Primary navigation">
           <a className="wordmark" href="#top" aria-label="Nam Pham, back to top">
-            Nam Pham
+            NAM<span>.</span>PHAM
           </a>
           <div className="navigationLinks">
             <a href="#work">Work</a>
@@ -38,7 +38,7 @@ export function Navigation() {
               Instagram
             </a>
             <a className="button buttonPrimary buttonCompact" href={mailto}>
-              Request Rate Card
+              Let&apos;s collaborate ↗
             </a>
           </div>
         </nav>

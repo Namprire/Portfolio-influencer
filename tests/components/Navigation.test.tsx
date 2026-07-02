@@ -16,7 +16,7 @@ describe("Navigation", () => {
       "href",
       expect.stringContaining("tiktok.com"),
     );
-    expect(screen.getByRole("link", { name: "Request Rate Card" })).toHaveAttribute(
+    expect(screen.getByRole("link", { name: /let's collaborate/i })).toHaveAttribute(
       "href",
       expect.stringMatching(/^mailto:nam2002\.NN@gmail\.com/),
     );

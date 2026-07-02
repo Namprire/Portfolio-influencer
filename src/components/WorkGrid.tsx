@@ -18,7 +18,7 @@ export function WorkGrid({ campaigns, initialCount = 6 }: WorkGridProps) {
       <div className="sectionHeader">
         <div>
           <p className="eyebrow">Selected campaigns</p>
-          <h2 id="work-title">Work that travelled.</h2>
+          <h2 id="work-title">Selected work</h2>
         </div>
         <p>
           Historical campaign results across consumer technology, desk setups, and
@@ -46,8 +46,8 @@ export function WorkGrid({ campaigns, initialCount = 6 }: WorkGridProps) {
               </div>
               <div className="workMeta">
                 <div>
+                  <span className="workPlatform">{campaign.platform}</span>
                   <h3>{campaign.brand}</h3>
-                  <p>{campaign.platform}</p>
                 </div>
                 <p className="viewCount">{campaign.viewsLabel} views</p>
               </div>

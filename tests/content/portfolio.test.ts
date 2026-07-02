@@ -28,4 +28,11 @@ describe("portfolio content", () => {
       /starting price|package price|€|\$[0-9]/,
     );
   });
+
+  it("uses image assets for every brand logo", () => {
+    expect(portfolio.brands).toHaveLength(27);
+    for (const brand of portfolio.brands) {
+      expect(brand.logo).toMatch(/^\/brands\/.+\.(svg|png)$/);
+    }
+  });
 });

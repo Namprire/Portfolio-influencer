@@ -7,8 +7,8 @@ export function ContactCTA() {
   return (
     <section className="contactSection" aria-labelledby="contact-title">
       <div className="contactInner container">
-        <p className="eyebrow">Start a conversation</p>
-        <h2 id="contact-title">Ready to collaborate?</h2>
+        <p className="eyebrow">Got a brief?</p>
+        <h2 id="contact-title">Let&apos;s make something worth watching</h2>
         <p>
           Share your product, campaign goal, timeline, and usage needs. I’ll reply with
           availability and the relevant rate card.
