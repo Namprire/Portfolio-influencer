@@ -1,3 +1,15 @@
+import { ContactCTA } from "@/src/components/ContactCTA";
+import { Hero } from "@/src/components/Hero";
+import { Navigation } from "@/src/components/Navigation";
+
 export default function PortfolioPage() {
-  return <main id="main-content">Nam Pham creator portfolio</main>;
+  return (
+    <>
+      <Navigation />
+      <main id="main-content">
+        <Hero />
+        <ContactCTA />
+      </main>
+    </>
+  );
 }
