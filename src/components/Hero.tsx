@@ -31,10 +31,10 @@ export function Hero() {
       </div>
       <div className="heroArtwork">
         <Image
-          src="/work/xiaomi-4-9m.webp"
-          alt="Xiaomi campaign by Nam Pham"
-          width={900}
-          height={1125}
+          src="/portraits/nam-profile.jpg"
+          alt="Portrait of Nam Pham"
+          width={800}
+          height={1200}
           priority
           sizes="(max-width: 760px) 100vw, 42vw"
         />

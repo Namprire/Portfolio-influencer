@@ -16,9 +16,9 @@ export default function PortfolioPage() {
       <Navigation />
       <main id="main-content">
         <Hero />
+        <BrandGrid brands={portfolio.brands} />
         <WorkGrid campaigns={portfolio.campaigns} />
         <ProofStrip />
-        <BrandGrid brands={portfolio.brands} />
         <AudienceSnapshot audience={portfolio.audience} />
         <Services services={portfolio.services} />
         <About />

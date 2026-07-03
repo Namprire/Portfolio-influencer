@@ -10,8 +10,8 @@ export function ProofStrip() {
           <span>Views across selected work</span>
         </div>
         <div className="proofCell">
-          <strong>85.4%</strong>
-          <span>Audience aged 18–34</span>
+          <strong>100+</strong>
+          <span>Brand campaigns</span>
         </div>
       </div>
     </section>

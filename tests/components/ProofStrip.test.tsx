@@ -9,6 +9,8 @@ describe("ProofStrip", () => {
     expect(screen.getByText("TikTok followers")).toBeVisible();
     expect(screen.getByText("Instagram followers")).toBeVisible();
     expect(screen.getByText("71M+")).toBeVisible();
-    expect(screen.getByText("85.4%")).toBeVisible();
+    expect(screen.getByText("100+")).toBeVisible();
+    expect(screen.getByText("Brand campaigns")).toBeVisible();
+    expect(screen.queryByText("Audience aged 18–34")).not.toBeInTheDocument();
   });
 });

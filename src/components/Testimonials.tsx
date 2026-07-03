@@ -7,7 +7,7 @@ type TestimonialsProps = {
 export function Testimonials({ testimonials }: TestimonialsProps) {
   return (
     <section
-      className="testimonialsSection pageShell"
+      className="testimonialsSection container"
       aria-labelledby="testimonials-title"
     >
       <header className="sectionHeader">
@@ -23,7 +23,12 @@ export function Testimonials({ testimonials }: TestimonialsProps) {
             <blockquote>
               <p>“{testimonial.quote}”</p>
             </blockquote>
-            <figcaption>{testimonial.brand}</figcaption>
+            <figcaption>
+              <strong>{testimonial.brand}</strong>
+              <span>
+                {testimonial.project} · {testimonial.year}
+              </span>
+            </figcaption>
           </figure>
         ))}
       </div>

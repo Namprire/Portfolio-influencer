@@ -13,6 +13,8 @@ describe("Testimonials", () => {
     expect(container.querySelectorAll("blockquote")).toHaveLength(2);
     expect(screen.getByText("ROKR / Robotime")).toBeVisible();
     expect(screen.getByText("Quntis")).toBeVisible();
+    expect(screen.getByText("Product collaboration · 2026")).toBeVisible();
+    expect(screen.getByText("Lighting campaign · 2026")).toBeVisible();
     expect(container).not.toHaveTextContent(/Michelle|Joanna/i);
   });
 });

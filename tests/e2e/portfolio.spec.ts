@@ -26,9 +26,10 @@ test("static demographics have no misleading updated date", async ({ page }) => 
 });
 
 test("responsive layouts stay within the viewport", async ({ page }) => {
+  await page.goto("/");
+
   for (const width of [375, 768, 1280, 1536]) {
     await page.setViewportSize({ width, height: 900 });
-    await page.goto("/");
 
     const widths = await page.evaluate(() => ({
       client: document.documentElement.clientWidth,
@@ -50,6 +51,21 @@ test("campaign and social links match the maintained content source", async ({
     .evaluateAll((links) => links.map((link) => (link as HTMLAnchorElement).href));
 
   expect(campaignHrefs).toEqual(portfolio.campaigns.map((campaign) => campaign.href));
+  await expect
+    .poll(() =>
+      page
+        .locator("#campaign-grid img")
+        .evaluateAll((images) =>
+          images
+            .filter(
+              (image) =>
+                !(image as HTMLImageElement).complete ||
+                (image as HTMLImageElement).naturalWidth === 0,
+            )
+            .map((image) => (image as HTMLImageElement).src),
+        ),
+    )
+    .toEqual([]);
   await expect(page.locator(`a[href="${portfolio.socials.tiktok}"]`)).toHaveCount(2);
   await expect(page.locator(`a[href="${portfolio.socials.instagram}"]`)).toHaveCount(
     2,
@@ -86,4 +102,26 @@ test("reduced motion disables campaign image movement", async ({ page }) => {
   const campaign = page.locator(".workCardLink").first();
   await campaign.hover();
   await expect(campaign.locator("img")).toHaveCSS("transform", "none");
+});
+
+test("brand experience appears before selected work", async ({ page }) => {
+  await page.goto("/");
+
+  const positions = await page.evaluate(() => ({
+    brands: document.querySelector(".brandSection")?.getBoundingClientRect().top,
+    work: document.querySelector(".workSection")?.getBoundingClientRect().top,
+  }));
+
+  expect(positions.brands).toBeLessThan(positions.work);
+});
+
+test("proof labels sit below their numbers", async ({ page }) => {
+  await page.goto("/");
+
+  for (const cell of await page.locator(".proofCell").all()) {
+    const positions = await cell.locator("strong, span").evaluateAll((elements) =>
+      elements.map((element) => element.getBoundingClientRect().top),
+    );
+    expect(positions[0]).toBeLessThan(positions[1]);
+  }
 });

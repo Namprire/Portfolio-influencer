@@ -9,7 +9,7 @@ describe("Hero", () => {
     expect(screen.getByRole("heading", { level: 1 })).toHaveAccessibleName(
       "Tech creator for brands worth watching",
     );
-    expect(screen.getByAltText("Xiaomi campaign by Nam Pham")).toBeVisible();
+    expect(screen.getByAltText("Portrait of Nam Pham")).toBeVisible();
     expect(screen.getByRole("link", { name: "Request Rate Card" })).toHaveAttribute(
       "href",
       expect.stringMatching(/^mailto:nam2002\.NN@gmail\.com/),

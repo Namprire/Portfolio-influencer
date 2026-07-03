@@ -2,39 +2,48 @@ export type Platform = "TikTok" | "Instagram";
 
 export type Campaign = {
   slug: string;
+  title: string;
   brand: string;
   platform: Platform;
   views: number;
   viewsLabel: string;
   href: string;
-  thumbnail: string;
+  thumbnail?: string;
 };
 
 export type Brand = { name: string; logo: string };
 export type Service = { title: string; description: string };
-export type Testimonial = { brand: string; quote: string };
+export type Testimonial = {
+  brand: string;
+  quote: string;
+  project: string;
+  year: string;
+};
 
 const campaigns: Campaign[] = [
   {
     slug: "acer-42m",
+    title: "Viral Tech Find",
     brand: "Acer",
     platform: "TikTok",
     views: 42_000_000,
     viewsLabel: "42M",
     href: "https://www.tiktok.com/@nam__p/video/6949227632659664133?lang=de-DE",
-    thumbnail: "/work/acer-42m.webp",
+    thumbnail: "/work/acer-42m-fake-window.webp",
   },
   {
     slug: "acer-12-2m",
+    title: "Acer Product Showcase",
     brand: "Acer",
     platform: "Instagram",
     views: 12_200_000,
     viewsLabel: "12.2M",
     href: "https://www.instagram.com/reel/CNgA-zSITXr/",
-    thumbnail: "/work/acer-12-2m.webp",
+    thumbnail: "/work/acer-12-2m.jpg",
   },
   {
     slug: "xiaomi-4-9m",
+    title: "Desk Setup Finds",
     brand: "Xiaomi",
     platform: "TikTok",
     views: 4_900_000,
@@ -44,6 +53,7 @@ const campaigns: Campaign[] = [
   },
   {
     slug: "vividstorm-4-1m",
+    title: "Room Setup Upgrade",
     brand: "Vividstorm",
     platform: "TikTok",
     views: 4_100_000,
@@ -53,6 +63,7 @@ const campaigns: Campaign[] = [
   },
   {
     slug: "obsbot-2-6m",
+    title: "Compact Webcam Demo",
     brand: "OBSBOT",
     platform: "TikTok",
     views: 2_600_000,
@@ -62,6 +73,7 @@ const campaigns: Campaign[] = [
   },
   {
     slug: "jmgo-1-8m",
+    title: "Smart Projector Setup",
     brand: "JMGO",
     platform: "TikTok",
     views: 1_800_000,
@@ -71,6 +83,7 @@ const campaigns: Campaign[] = [
   },
   {
     slug: "gigabyte-1-2m",
+    title: "PC Hardware Find",
     brand: "Gigabyte",
     platform: "TikTok",
     views: 1_200_000,
@@ -80,6 +93,7 @@ const campaigns: Campaign[] = [
   },
   {
     slug: "govee-1-1m",
+    title: "Smart Lighting Setup",
     brand: "Govee",
     platform: "TikTok",
     views: 1_100_000,
@@ -89,21 +103,23 @@ const campaigns: Campaign[] = [
   },
   {
     slug: "narwal-1m",
+    title: "Robot Vacuum Showcase",
     brand: "Narwal",
     platform: "Instagram",
     views: 1_000_000,
     viewsLabel: "1M",
     href: "https://www.instagram.com/reel/CSj9U2OjshE/",
-    thumbnail: "/work/narwal-1m.webp",
+    thumbnail: "/work/narwal-1m.jpg",
   },
   {
     slug: "jmgo-250k",
+    title: "Home Cinema Demo",
     brand: "JMGO",
     platform: "Instagram",
     views: 250_000,
     viewsLabel: "250K",
     href: "https://www.instagram.com/reel/CTaTIxejjUj/",
-    thumbnail: "/work/jmgo-250k.webp",
+    thumbnail: "/work/jmgo-250k.jpg",
   },
 ];
 
@@ -182,12 +198,16 @@ export const portfolio = {
   testimonials: [
     {
       brand: "ROKR / Robotime",
+      project: "Product collaboration",
+      year: "2026",
       quote:
         "It has been an absolute pleasure collaborating with you. We truly appreciate the creativity, effort, and professionalism you’ve brought to every project.",
     },
     {
       brand: "Quntis",
-      quote: "We collaborated in 2023, and we really liked your work.",
+      project: "Lighting campaign",
+      year: "2026",
+      quote: "We collaborated in 2026, and we really liked your work.",
     },
   ] satisfies Testimonial[],
 } as const;

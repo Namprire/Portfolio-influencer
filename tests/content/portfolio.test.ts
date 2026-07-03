@@ -35,4 +35,30 @@ describe("portfolio content", () => {
       expect(brand.logo).toMatch(/^\/brands\/.+\.(svg|png)$/);
     }
   });
+
+  it("includes project titles and testimonial metadata", () => {
+    expect(portfolio.campaigns.every((campaign) => campaign.title.length > 0)).toBe(true);
+    expect(portfolio.campaigns[0].thumbnail).toBe("/work/acer-42m-fake-window.webp");
+    expect(portfolio.testimonials).toEqual(
+      expect.arrayContaining([
+        expect.objectContaining({ project: "Product collaboration", year: "2026" }),
+        expect.objectContaining({ project: "Lighting campaign", year: "2026" }),
+      ]),
+    );
+    expect(portfolio.testimonials.every(({ year }) => year === "2026")).toBe(true);
+    expect(portfolio.testimonials.some(({ quote }) => quote.includes("2023"))).toBe(false);
+  });
+
+  it("uses a thumbnail for every campaign", () => {
+    expect(portfolio.campaigns.every((campaign) => Boolean(campaign.thumbnail))).toBe(true);
+    expect(
+      portfolio.campaigns
+        .filter(({ slug }) => ["acer-12-2m", "narwal-1m", "jmgo-250k"].includes(slug))
+        .map(({ thumbnail }) => thumbnail),
+    ).toEqual([
+      "/work/acer-12-2m.jpg",
+      "/work/narwal-1m.jpg",
+      "/work/jmgo-250k.jpg",
+    ]);
+  });
 });

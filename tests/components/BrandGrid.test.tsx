@@ -4,13 +4,13 @@ import { BrandGrid } from "@/src/components/BrandGrid";
 import { portfolio } from "@/src/content/portfolio";
 
 describe("BrandGrid", () => {
-  it("renders every confirmed brand as a logo image", () => {
+  it("renders every confirmed brand as a consistent text wordmark", () => {
     render(<BrandGrid brands={portfolio.brands} />);
 
     expect(screen.getAllByRole("listitem")).toHaveLength(27);
-    expect(screen.getAllByRole("img")).toHaveLength(27);
-    expect(screen.getByRole("img", { name: "Acer" })).toBeVisible();
-    expect(screen.getByRole("img", { name: "Quntis" })).toBeVisible();
+    expect(screen.queryAllByRole("img")).toHaveLength(0);
+    expect(screen.getAllByText("Acer")).toHaveLength(2);
+    expect(screen.getAllByText("Quntis")).toHaveLength(2);
     expect(screen.getByText(/Bosch and Audi reflect in-house experience/i)).toBeVisible();
   });
 });

@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nam Pham — Tech & AI Creator</title>
+  <style>
+    :root {
+      --ink: #132018;
+      --muted: #5e6d63;
+      --paper: #f6f3ea;
+      --card: #fffdf7;
+      --accent: #1f6f4a;
+      --accent-soft: #dceade;
+      --line: #d8ddd7;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--paper);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.55;
+    }
+    main { width: min(1060px, calc(100% - 40px)); margin: 0 auto; }
+    header { padding: 72px 0 42px; }
+    .eyebrow { color: var(--accent); font-weight: 750; letter-spacing: .08em; text-transform: uppercase; }
+    h1 { max-width: 850px; margin: 12px 0 20px; font-size: clamp(2.5rem, 7vw, 5.4rem); line-height: .98; letter-spacing: -.055em; }
+    h2 { margin: 0 0 20px; font-size: clamp(1.8rem, 4vw, 2.8rem); letter-spacing: -.035em; }
+    h3 { margin: 0 0 8px; }
+    p { color: var(--muted); }
+    .lead { max-width: 720px; font-size: 1.2rem; }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+    .button {
+      display: inline-block;
+      padding: 12px 18px;
+      border-radius: 999px;
+      background: var(--accent);
+      color: white;
+      text-decoration: none;
+      font-weight: 700;
+    }
+    .button.secondary { color: var(--accent); background: transparent; border: 1px solid var(--accent); }
+    section { padding: 42px 0; border-top: 1px solid var(--line); }
+    .stats, .grid { display: grid; gap: 16px; }
+    .stats { grid-template-columns: repeat(4, 1fr); }
+    .grid.three { grid-template-columns: repeat(3, 1fr); }
+    .grid.two { grid-template-columns: repeat(2, 1fr); }
+    .card { padding: 24px; border: 1px solid var(--line); border-radius: 20px; background: var(--card); }
+    .stat strong { display: block; font-size: 2rem; color: var(--ink); }
+    .tag { display: inline-block; margin: 4px 4px 0 0; padding: 6px 10px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); font-size: .9rem; font-weight: 650; }
+    .price { margin: 6px 0; color: var(--accent); font-size: 1.8rem; font-weight: 800; }
+    ul { padding-left: 20px; color: var(--muted); }
+    .sample { min-height: 230px; display: flex; flex-direction: column; justify-content: space-between; }
+    .placeholder { padding: 28px 16px; text-align: center; border: 1px dashed #94a49a; border-radius: 14px; color: var(--muted); }
+    footer { padding: 50px 0 70px; }
+    @media (max-width: 760px) {
+      .stats, .grid.three, .grid.two { grid-template-columns: 1fr; }
+      header { padding-top: 44px; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div class="eyebrow">AI engineer × tech creator</div>
+      <h1>I make complex technology feel useful, human, and worth trying.</h1>
+      <p class="lead">I’m Nam Pham—an AI Software Engineer at CERN and a tech creator with 828K+ TikTok followers. I create short-form content for AI, SaaS, consumer-tech, productivity, and gadget brands.</p>
+      <div class="actions">
+        <a class="button" href="mailto:nam2002.nn@gmail.com?subject=Paid%20content%20collaboration">Discuss a campaign</a>
+        <a class="button secondary" href="https://www.tiktok.com/@nam__p">View TikTok</a>
+      </div>
+    </header>
+
+    <section>
+      <div class="stats">
+        <div class="card stat"><strong>828K+</strong><span>TikTok followers</span></div>
+        <div class="card stat"><strong>49.9M</strong><span>TikTok likes</span></div>
+        <div class="card stat"><strong>58K+</strong><span>Instagram followers</span></div>
+        <div class="card stat"><strong>100+</strong><span>Tech assets created</span></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Why brands work with me</h2>
+      <div class="grid three">
+        <article class="card"><h3>Technical credibility</h3><p>I work with AI agents, RAG, developer tools, network APIs, and AI-assisted software engineering at CERN.</p></article>
+        <article class="card"><h3>Creator experience</h3><p>I have produced viral gadget, desk-setup, smart-home, and technology content for a large global audience.</p></article>
+        <article class="card"><h3>Human storytelling</h3><p>My international story spans Germany, Japan, Bosch, the University of Tokyo, Audi, CERN, and Switzerland.</p></article>
+      </div>
+    </section>
+
+    <section>
+      <h2>Selected work</h2>
+      <p>Replace the placeholders below with the three new sample links, then add your strongest historical brand examples.</p>
+      <div class="grid three">
+        <article class="card sample"><div><span class="tag">AI / SaaS</span><h3>Product walkthrough</h3><p>A fast problem–solution demonstration that makes a technical tool immediately understandable.</p></div><div class="placeholder">Add AI/SaaS sample link</div></article>
+        <article class="card sample"><div><span class="tag">Consumer tech</span><h3>Everyday product story</h3><p>A visual hook, practical use case, and clear reason the product belongs in daily life.</p></div><div class="placeholder">Add gadget sample link</div></article>
+        <article class="card sample"><div><span class="tag">Productivity</span><h3>Before-and-after workflow</h3><p>A relatable frustration transformed into a short, useful product demonstration.</p></div><div class="placeholder">Add productivity sample link</div></article>
+      </div>
+    </section>
+
+    <section>
+      <h2>Campaign options</h2>
+      <div class="grid three">
+        <article class="card"><h3>Single UGC video</h3><div class="price">€350</div><ul><li>Concept and hook</li><li>Script, filming, and edit</li><li>One revision round</li></ul></article>
+        <article class="card"><h3>Three-video test</h3><div class="price">€900</div><ul><li>Three distinct creative angles</li><li>Hooks and scripts</li><li>One revision round per video</li></ul></article>
+        <article class="card"><h3>Monthly content</h3><div class="price">€2,000</div><ul><li>Eight short-form videos</li><li>Monthly creative planning</li><li>Organized delivery</li></ul></article>
+      </div>
+      <p>Organic posting, paid advertising usage, whitelisting, raw footage, category exclusivity, and extended licensing are quoted separately.</p>
+    </section>
+
+    <section>
+      <h2>Production process</h2>
+      <div class="grid two">
+        <article class="card"><h3>1. Brief and research</h3><p>We align on the customer, objective, platforms, deliverables, usage, and deadline.</p></article>
+        <article class="card"><h3>2. Creative direction</h3><p>I develop hooks, concepts, and a script built for the product and target audience.</p></article>
+        <article class="card"><h3>3. Production</h3><p>I film and edit natural short-form content with captions and product integration.</p></article>
+        <article class="card"><h3>4. Delivery and iteration</h3><p>You receive organized files, one agreed revision round, and options for the next campaign.</p></article>
+      </div>
+    </section>
+
+    <section>
+      <h2>Previous brand experience</h2>
+      <p>
+        <span class="tag">Govee</span><span class="tag">JMGO</span><span class="tag">Gigabyte</span>
+        <span class="tag">Narwal</span><span class="tag">Xiaomi</span><span class="tag">Fifine</span>
+        <span class="tag">FlexiSpot</span><span class="tag">Autonomous</span><span class="tag">SwitchBot</span>
+        <span class="tag">ROKR</span><span class="tag">SHARGE</span>
+      </p>
+      <div class="card"><h3>Client proof</h3><p>Add two short approved testimonials or excerpts from positive collaboration emails here. Keep each quote under three sentences and name the brand/contact only with permission.</p></div>
+    </section>
+
+    <footer>
+      <h2>Let’s make technical products easier to understand.</h2>
+      <div class="actions">
+        <a class="button" href="mailto:nam2002.nn@gmail.com?subject=Paid%20content%20collaboration">nam2002.nn@gmail.com</a>
+        <a class="button secondary" href="https://www.instagram.com/nam___p/">Instagram</a>
+      </div>
+    </footer>
+  </main>
+</body>
+</html>
